@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Trend Battleground</title>
+    <style>
+        body { margin: 0; background: #0a0a0a; color: #fff; font-family: Arial; display: flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column; touch-action: manipulation; }
+        #tapBtn { width: 180px; height: 180px; border-radius: 50%; background: linear-gradient(135deg, #ff006e, #8338ec); border: none; font-size: 22px; font-weight: bold; color: white; box-shadow: 0 10px 30px rgba(255,0,110,0.5); }
+        #tapBtn:active { transform: scale(0.95); }
+        #score { font-size: 50px; margin: 20px; font-weight: bold; }
+        h1 { font-size: 28px; margin-bottom: 25px; background: linear-gradient(90deg, #ff006e, #8338ec); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body>
+    <h1>TREND BATTLEGROUND</h1>
+    <div id="score">0</div>
+    <button id="tapBtn" onclick="addScore()">TAP!</button>
+    <script>
+        let score = 0;
+        function addScore() {
+            score++;
+            document.getElementById('score').textContent = score;
+        }
+    </script>
+</body>
+</html>
